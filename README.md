@@ -1,30 +1,61 @@
-OSS Audit Project - [24BAI10161]
+# OSS Audit Project - System & Software Auditor
 
-Name: [SAMRIDHISHREE]
-Registration Number: [24BAI10161]
-Chosen Software: [Python- PyCharm]
+**Student:** SAMRIDHISHREE  
+**Registration Number:** 24BAI10161  
+**Chosen Software:** Python (PyCharm IDE)  
+**Course:** Open Source Software Audit Project
 
-Scripts in this Repository
+---
 
-1. script1_system_identity.sh i.e script1.sh
-Displays system info like Linux distribution, kernel version, current user, uptime, and date.
+## 📋 Overview
 
-2. script2_package_inspector.sh i.e script2.sh
-Checks if my chosen software is installed, shows its version and license, and prints a short description using a case statement.
+This project consists of five comprehensive shell scripts designed to audit and analyze various aspects of a Linux-based open source system. The scripts perform system identification, package inspection, disk auditing, log analysis, and generate a personalized open source manifesto.
 
-3. script3_disk_auditor.sh i.e script3.sh
-Loops through system directories (/etc, /var/log, /home, etc.) and reports disk usage and permissions for each.
+---
 
-4. script4_log_analyzer.sh i.e script4.sh
-Reads a log file line by line, counts how many lines contain a specific keyword (like "error"), and prints the last 5 matching lines.
+## 🚀 Scripts Description
 
-5. script5_manifesto_generator.sh i.e script5.sh
-Asks three questions about open source, then creates a personalized manifesto text file with the answers.
+### 1. System Identity Script (`script1_system_identity.sh`)
+Displays essential system information including:
+- Linux distribution details
+- Kernel version
+- Current logged-in user
+- System uptime
+- Current date and time
 
-How to Run:
-chmod +x script*.sh
-./script1_system_identity.sh
-./script2_package_inspector.sh
-./script3_disk_auditor.sh
-./script4_log_analyzer.sh /var/log/syslog error
-./script5_manifesto_generator.sh
+### 2. Package Inspector (`script2_package_inspector.sh`)
+Audits the chosen software (Python/PyCharm) by:
+- Checking installation status
+- Displaying version information
+- Showing license details
+- Providing a brief description via case statement
+
+### 3. Disk Auditor (`script3_disk_auditor.sh`)
+Analyzes disk usage and permissions for system directories:
+- `/etc` - Configuration files
+- `/var/log` - System logs
+- `/home` - User directories
+- Additional system directories
+
+### 4. Log Analyzer (`script4_log_analyzer.sh`)
+Performs detailed log file analysis:
+- Reads log files line by line
+- Counts occurrences of specific keywords (e.g., "error")
+- Displays the last 5 matching lines
+
+### 5. Manifesto Generator (`script5_manifesto_generator.sh`)
+Interactive script that:
+- Asks 3 questions about open source philosophy
+- Generates a personalized manifesto text file
+- Saves responses in a structured format
+
+---
+
+## 📦 Prerequisites
+
+- Linux-based operating system (Ubuntu/Debian/CentOS/RHEL recommended)
+- Bash shell (version 4.0+)
+- Required permissions to read system directories and logs
+- Sudo access for comprehensive system auditing
+
+---
